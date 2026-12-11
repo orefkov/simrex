@@ -5,7 +5,7 @@ include(FetchContent)
 
 project(
     simrex
-    VERSION 1.0.0
+    VERSION 1.1.0
     DESCRIPTION "Wrapper for simstr strings for Oniguruma regexp"
     HOMEPAGE_URL "https://github.com/orefkov/simrex"
     LANGUAGES CXX
@@ -53,7 +53,7 @@ function(add_simstr)
         simstr
         GIT_REPOSITORY https://github.com/orefkov/simstr.git
         GIT_SHALLOW TRUE
-        GIT_TAG tags/rel1.2.6
+        GIT_TAG tags/rel2.2.0
         FIND_PACKAGE_ARGS NAMES simstr
     )
     FetchContent_MakeAvailable(simstr)
@@ -87,7 +87,7 @@ if(BUILD_SHARED_LIBS)
     add_compile_definitions(SIMREX_IN_SHARED)
     # Себе объявим, что мы должны экспортировать функции
     target_compile_definitions(simrex_simrex PRIVATE SIMREX_EXPORT)
-endif(SIMREX_IN_SHARED)
+endif(BUILD_SHARED_LIBS)
 
 if(SIMREX_BUILD_TESTS)
     enable_testing()
