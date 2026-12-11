@@ -346,7 +346,8 @@ public:
             if (delta) {
                 parts.emplace_back(from(last, delta));
             }
-            parts.emplace_back(calcParts.emplace_back(replacer(match)));
+            calcParts.emplace_back(replacer(match));
+            parts.emplace_back(calcParts.back().symbols(), calcParts.back().length());
             last = match[0].first + match[0].second.len;
         }
         if (last < from.len) {
