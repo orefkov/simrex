@@ -5,7 +5,7 @@ include(FetchContent)
 
 project(
     simrex
-    VERSION 1.1.0
+    VERSION 1.1.1
     DESCRIPTION "Wrapper for simstr strings for Oniguruma regexp"
     HOMEPAGE_URL "https://github.com/orefkov/simrex"
     LANGUAGES CXX
