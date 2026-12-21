@@ -61,4 +61,4 @@ Found: at pos 10, text: baaa
 ```
 
 ## Generated documentation
-[Located here](https://snegopat.ru/simrex/docs/)
+[Located here](https://orefkov.github.io/simrex/docs/)
