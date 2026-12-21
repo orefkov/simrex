@@ -4,7 +4,7 @@
 Intended for working with regular expressions when using the [simstr](https://github.com/orefkov/simstr) library.
 [Oniguruma](https://github.com/kkos/oniguruma) is used as the regular expression engine.
 
-Version 1.0.0
+Version 1.1.3
 
 This library contains a simple implementation of a simple OnigRegexp object for working with regular expressions
 using the `Oniguruma` engine with the use of string objects from the *simstr* library.

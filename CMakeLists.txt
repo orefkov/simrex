@@ -5,7 +5,7 @@ include(FetchContent)
 
 project(
     simrex
-    VERSION 1.1.2
+    VERSION 1.1.3
     DESCRIPTION "Wrapper for simstr strings for Oniguruma regexp"
     HOMEPAGE_URL "https://github.com/orefkov/simrex"
     LANGUAGES CXX
@@ -53,8 +53,8 @@ function(add_simstr)
         simstr
         GIT_REPOSITORY https://github.com/orefkov/simstr.git
         GIT_SHALLOW TRUE
-        GIT_TAG tags/rel2.2.3
-        FIND_PACKAGE_ARGS NAMES simstr
+        GIT_TAG tags/rel2.3.0
+        FIND_PACKAGE_ARGS NAMES simstr 2.3.0
     )
     FetchContent_MakeAvailable(simstr)
 endfunction()
